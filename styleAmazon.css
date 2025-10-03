@@ -1,0 +1,275 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.faixa-topo {
+    background-color: #0f1111;
+    color: #ddd;
+    font-size: 13px;
+    padding: 5px 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.faixa-topo a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+
+.cabecalho {
+    background-color: #131921;
+    color: white;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-amazon {
+    font-size: clamp(16px, 2vw, 20px);
+    /* tamanho mínimo 16px, máximo 20px, responsivo no meio */
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+
+.area-busca {
+    flex: 1;
+    margin: 10px 15px;
+    display: flex;
+    max-width: 600px;
+    min-width: 200px;
+}
+
+
+
+.campo-busca {
+    height: calc(30px + 2vw);
+    padding: 0 calc(10px + 0.5vw);
+    flex: 1;
+    border: none;
+    height: 40px;
+    padding: 0 10px;
+}
+
+.botao-busca {
+    background-color: #ff9900;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    padding: 0 15px;
+    margin-left: -10px;
+    cursor: pointer;
+}
+
+.botao-busca:hover {
+    background-color: #e38900;
+}
+
+
+.area-conta {
+    color: white;
+    font-size: 13px;
+    margin-left: 15px;
+}
+
+.area-conta a {
+    color: white;
+    text-decoration: none;
+}
+
+.carrinho {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 15px;
+    color: white;
+}
+
+.numero-carrinho {
+    color: #ff9900;
+    font-weight: bold;
+}
+
+
+.barra-categorias {
+    background-color: #232f3e;
+    color: white;
+    padding: 8px 10px;
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.barra-categorias a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 15.5px;
+    margin-left: 25px;
+}
+
+.barra-categorias a:hover {
+    text-decoration: underline;
+}
+
+
+.botao-todos {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+/* Cards */
+.caixa-ofertas {
+    margin-top: -300px;
+    padding-bottom: 100px;
+}
+
+.cartao {
+    border: 1px solid #ddd;
+    padding: 15px;
+    background: white;
+    height: 100%;
+    text-align: center;
+}
+
+.cartao h5 {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.cartao img {
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+
+
+.img-card2 {
+    width: 80px;
+    height: auto;
+    margin: 5px;
+}
+
+.produto {
+    display: inline-block;
+    text-align: center;
+}
+
+
+.desconto span {
+    background: red;
+    color: white;
+    border-radius: 3px;
+    padding: 2px 6px;
+    display: inline-block;
+    font-size: 12px;
+    text-align: center;
+}
+
+.img-card4 {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.link-mais {
+    color: #000000;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.link-mais:hover {
+    text-decoration: underline;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #232F3E;
+    color: #ddd;
+    font-size: 14px;
+    padding-top: 30px;
+}
+
+.rodape a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
+
+
+/* Combinador >: estiliza apenas filhos diretos */
+.rodape>h6 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.rodape-base {
+    background-color: #131A22;
+    color: #aaa;
+    font-size: 12px;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.rodape-logo {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.rodape-logo img {
+    height: 30px;
+}
+
+
+/* Celulares */
+@media (max-width: 576px) {
+    .faixa-topo {
+        font-size: 12px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .cabecalho {
+        padding: 15px;
+    }
+
+    .area-busca {
+        flex-direction: column;
+    }
+
+    .campo-busca {
+        border-radius: 4px;
+        margin-bottom: 8px;
+    }
+
+    .botao-busca {
+        border-radius: 4px;
+        margin-left: 0;
+    }
+
+    .caixa-ofertas .col-md-3 {
+        flex: 0 0 100%;
+        /* 1 card por linha */
+        max-width: 100%;
+    }
+
+    .img-card4 {
+        width: 80px;
+        height: 80px;
+    }
+}

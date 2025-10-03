@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clone - Amazon</title>
+
+    <link rel="stylesheet" type="text/css" href="styleAmazon.css">
+    <link rel="icon" href="./icon/logo_amazon.ico" type="image/x-icon">
+
+
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</head>
+
+<body>
+
+    <div class="faixa-topo">
+        <span>A entrega será feita em São Paulo 01000000</span>
+        <a href="#">Atualizar CEP</a>
+    </div>
+
+
+    <div class="cabecalho d-flex align-items-center">
+
+        <a href="#" class="logo-amazon me-3">Amazon.com.br</a>
+
+
+        <form class="area-busca d-flex">
+            <input type="text" class="form-control campo-busca" placeholder="Pesquisar Amazon.com.br">
+            <button class="botao-busca">
+                🔍
+            </button>
+        </form>
+
+        <!-- Área conta e listas -->
+        <div class="area-conta">
+            <div>Olá, faça seu login</div>
+            <a href="#">Contas e Listas</a>
+        </div>
+
+        <!-- Área pedidos -->
+        <div class="area-conta">
+            <div>Devoluções</div>
+            <a href="#">e Pedidos</a>
+        </div>
+
+        <!-- Carrinho -->
+        <div class="carrinho">
+            🛒 <span class="numero-carrinho">0</span>
+        </div>
+    </div>
+
+    <!-- Barra de categorias -->
+    <div class="barra-categorias d-flex align-items-center">
+        <div class="botao-todos">☰ Todos</div>
+        <a href="#">Venda na Amazon</a>
+        <a href="#">Mais Vendidos</a>
+        <a href="#">Ofertas do Dia</a>
+        <a href="#">Prime</a>
+        <a href="#">Livros</a>
+        <a href="#">Música</a>
+        <a href="#">Computadores</a>
+        <a href="#">Eletrônicos</a>
+        <a href="#">Games</a>
+        <div class="ms-auto"><strong>Pecadores</strong> - Assista agora</div>
+    </div>
+
+
+    <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="d-block w-100" src="./img/amazon_1.jpg" alt="First slide">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="./img/amazon_2.jpg" alt="Second slide">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="./img/amazon_3.jpg" alt="Third slide">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="./img/amazon_4.jpg" alt="Third slide">
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+    <div class="container caixa-ofertas">
+        <div class="row g-3">
+            <div class="col-md-3">
+                <div class="cartao">
+                    <h5>Continue Comprando</h5>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/41x53N3ffmL._AC_SY145_.jpg"
+                            alt="Controle verde">
+                        <div class="desconto">
+                            <p><span>23% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/61WoHgPnOGL._AC_SY95_.jpg"
+                            alt="Jogo Perfil Express Filmes e Séries - Grow">
+                        <div class="desconto">
+                            <p><span>20% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/61x63rA6xyL._AC_SY95_.jpg"
+                            alt="Jogo Sorriu Bebeu, Jogo Divertido para Amigos, 2-8 jogadores">
+                        <div class="desconto">
+                            <p><span>20% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/61ACeY8sqvL._AC_SY145_.jpg"
+                            alt="Galápagos, The Mind, Jogo de Cartas Casual para Amigos, 2 a 4 jogadores, 15 minutos por partida">
+                        <div class="desconto">
+                            <p><span>20% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <a href="#" class="link-mais">Ver mais</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-3">
+                <div class="cartao">
+                    <h5>Ofertas melhores avaliadas</h5>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/71xoR4A6q-L._AC_SY145_.jpg"
+                            alt="Echo Dot">
+                        <div class="desconto">
+                            <p><span>23% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/712JlBgtkJL._AC_SY145_.jpg"
+                            alt="Kindle">
+                        <div class="desconto">
+                            <p><span>20% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/61qQCckVsqL._AC_SY145_.jpg"
+                            alt="Fire TV Stick HD (Geração mais recente) | Com controle remoto por voz com Alexa (inclui comandos de TV), controles de casa inteligente e streaming em HD">
+                        <div class="desconto">
+                            <p><span>20% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="img-card2" src="https://m.media-amazon.com/images/I/41rfDU6FGqL._AC_SY145_.jpg"
+                            alt="Apple iPhone 13 (128 GB) - Meia-noite">
+                        <div class="desconto">
+                            <p><span>20% off</span> Oferta</p>
+                        </div>
+                    </div>
+                    <a href="#" class="link-mais">Ver mais</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-3">
+                <div class="cartao">
+                    <h5>Ofertas do Dia: Até 40% de desconto</h5>
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/32/br-events/2024/Value/gateway/10891_XCM_Desktop_CatCard_value_379x304._SY304_CB560975651_.jpg"
+                        alt="Caixa Amazon">
+                    <a href="#" class="link-mais">Ver Ofertas do Dia</a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-3">
+                <div class="cartao">
+                    <h5>Até 60% off no Dia das Crianças</h5>
+                    <div class="row row-cols-2 g-2">
+                        <div class="col">
+                            <img class="img-card4" src="./img/brinquedos.jpeg" alt="Brinquedo">
+                            <p class="m-0">Brinquedos</p>
+                        </div>
+                        <div class="col">
+                            <img class="img-card4" src="./img/livros.jpeg" alt="Livro">
+                            <p class="m-0">Livros</p>
+                        </div>
+                        <div class="col">
+                            <img class="img-card4" src="./img/baby.jpeg" alt="Bebês">
+                            <p class="m-0">Bebês</p>
+                        </div>
+                        <div class="col">
+                            <img class="img-card4" src="./img/roupa.jpeg" alt="Moda Infantil">
+                            <p class="m-0">Moda Infantil</p>
+                        </div>
+                    </div>
+                    <a href="#" class="link-mais">Veja tudo em Dia das Crianças</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="rodape">
+        <div class="text-center mb-4">
+            <a href="#">Voltar ao início</a>
+        </div>
+
+        <div class="container">
+            <div class="row text-start">
+                <div class="col-md-3">
+                    <h6>Conheça-nos</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Sobre a Amazon</a></li>
+                        <li><a href="#">Informações corporativas</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                        <li><a href="#">Comunicados à imprensa</a></li>
+                        <li><a href="#">Comunidade</a></li>
+                        <li><a href="#">Acessibilidade</a></li>
+                        <li><a href="#">Amazon Science</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6>Ganhe dinheiro conosco</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Venda na Amazon</a></li>
+                        <li><a href="#">Proteja e construa sua marca</a></li>
+                        <li><a href="#">Forneça para a Amazon</a></li>
+                        <li><a href="#">Publique seus livros</a></li>
+                        <li><a href="#">Seja um associado</a></li>
+                        <li><a href="#">Anuncie seus produtos</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6>Pagamento</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Meios de Pagamento</a></li>
+                        <li><a href="#">Compre com Pontos</a></li>
+                        <li><a href="#">Cartão de Crédito</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6>Deixe-nos ajudar você</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Sua conta</a></li>
+                        <li><a href="#">Frete e prazo de entrega</a></li>
+                        <li><a href="#">Devoluções e reembolsos</a></li>
+                        <li><a href="#">Gerencie seu conteúdo e dispositivos</a></li>
+                        <li><a href="#">Recalls e alertas de segurança do produto</a></li>
+                        <li><a href="#">Ajuda</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="rodape-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon Logo">
+            <span style="margin-left:10px; background:#37475A; padding:5px 10px; border-radius:5px;">🇧🇷
+                Brasil</span>
+        </div>
+
+        
+        <div class="rodape-base">
+            <p>Condições de Uso | Notificação de Privacidade | Cookies | Anúncios Baseados em Interesses</p>
+            <p>© 2021-2025 Amazon.com, Inc. ou suas afiliadas</p>
+            <p>Amazon Serviços de Varejo do Brasil Ltda. | CNPJ 15.436.940/0001-03</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
